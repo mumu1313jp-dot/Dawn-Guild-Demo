@@ -1,16 +1,21 @@
 # 黎明旅團 Dawn Guild
 
-## [下載 Windows 試玩版 v0.5（90 MiB）](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/download/untagged-0c493f684fe2158529e1/DG-Demo-0.5.zip)
+## [下載 Windows x64 試玩版 v0.8.1（95.6 MiB）](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/download/v0.8.1/DG-Demo-0.8.1.zip)
 
-[查看版本紀錄](../../releases)
+[版本說明及所有下載檔](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/latest)
 
-適用 Windows x64。請下載 **DG-Demo-0.5.zip**，完整解壓縮後執行 **DawnGuild.exe**。請保留同資料夾內的 DawnGuild.pck。無須安裝 Godot。
+1. 下載 **DG-Demo-0.8.1.zip**，完整解壓縮到新資料夾。請勿使用 GitHub 的 Code → Download ZIP。
+2. 雙擊 **DawnGuild.exe**，保留同資料夾的 **DawnGuild.pck**。無須安裝 Godot。
+3. 在大廳選擇空白欄位建立旅團，或讀取既有進度。舊版玩家請先備份 `%APPDATA%\Godot\app_userdata\DG Dawn Guild`。
 
-## 第一次出發
-- 點擊主城目的地，或使用 WASD 移動、E 互動。從東門開始遠征。
-- 按 Esc 開啟設定。通關後自動存檔，也可使用三個手動欄位。
-- 若曾玩過開發版，建議先用空白欄位備份進度。
+### 從諾基出發
 
-本次試玩包含四章 48 關、35 名可招募英雄、八件調查委託，以及新版諾基主城和戰鬥特效。內容與平衡仍在調整。
+- 點選目的地，或用 WASD 移動、E 進入、Q 交談。Home 可從店鋪回城。
+- 從東門開始第一趟遠征，按空白鍵開始或暫停戰鬥。停留 12 秒會出現指路提示，可在「設定 → 新手教學」調整。
+- 通過 1-03 後，從「遠征」或「旅團手記」進入「探索與回訪」。
+- 離開時請從設定或大廳選「離開遊戲」，讓遊戲確認已保存進度。
 
-SHA-256: 8898b69df6a3868724edd0735bcd8d5f32bb4306e0c415c0aa00453ccf455c99
+本版包含四章 48 關、35 位英雄、31 組羈絆、20 處藏寶及通關後的夜信。歡迎回報遊玩時卡住的位置、關卡及隊伍搭配。
+
+SHA-256
+`b98677d8066ef5f81fb1348d4ede2b3aff43c4e5e7200b0b0bd55ba795c81261`
