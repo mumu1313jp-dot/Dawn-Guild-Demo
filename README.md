@@ -1,16 +1,27 @@
 # 黎明旅團 Dawn Guild
 
-## [下載 Windows x64 試玩版 v0.8.2（95.6 MiB）](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/download/v0.8.2/DG-Demo-0.8.2.zip)
+## [下載 Windows x64 試玩版 v0.9.2（95.6 MiB）](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/download/v0.9.2/DG-Demo-0.9.2.zip)
+
+請下載上方的遊戲壓縮檔。GitHub 自動產生的 Source code 和 Code → Download ZIP 都無法啟動遊戲。
 
 [版本說明及所有下載檔](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/latest)
 
-1. 下載 **DG-Demo-0.8.2.zip**，完整解壓縮到新資料夾。請勿使用 GitHub 的 Code → Download ZIP。
+## 本次試玩重點
+
+- 第二、三、四章首次出戰分別需要 3 人達 20 級、4 人達 40 級、5 人達 60 級。前排敵人已強化，請留意範圍攻擊後的追擊與防守。
+- 在試煉聖域挑戰五種職業首領。橘色預警出現時施放指定職業的技能，成功中斷可造成首領生命上限 5% 的傷害。
+- 酒館九折十連為 1,080 G，單抽與十連共用 50 抽保底。抽到六星立即重計。
+- 舊玩家請先備份再試玩，勿用舊版讀取新版存檔。
+
+## 開始遊戲
+
+1. 下載 **DG-Demo-0.9.2.zip**，完整解壓縮到新資料夾。請勿使用 GitHub 的 Code → Download ZIP。
 2. 雙擊 **DawnGuild.exe**，保留同資料夾的 **DawnGuild.pck**。無須安裝 Godot。
 3. 在大廳選擇空白欄位建立旅團，或讀取既有進度。舊版玩家請先備份 `%APPDATA%\Godot\app_userdata\DG Dawn Guild`。
 
-### v0.8.2 職業顯示與篩選
+### 職業顯示與篩選
 
-旅團卡片分開顯示職業與技能。旅團、圖鑑及星途與羈絆都可按職業篩選，再按同一職業或「全職業」取消。更新後請從大廳右下角確認版本為 v0.8.2，在同一台電腦、同一 Windows 帳戶下可直接讀取原旅團。
+旅團卡片分開顯示職業與技能。旅團、圖鑑及星途與羈絆都可按職業篩選，再按同一職業或「全職業」取消。更新後請從大廳右下角確認版本為 v0.9.2，在同一台電腦、同一 Windows 帳戶下可直接讀取原旅團。
 
 ### 從諾基出發
 
@@ -22,4 +33,4 @@
 本版包含四章 48 關、35 位英雄、31 組羈絆、20 處藏寶及通關後的夜信。歡迎回報遊玩時卡住的位置、關卡及隊伍搭配。
 
 SHA-256
-`b7b009ae9e5538ad3b693ac761d2947a8aa9d2d80cd440b5a8054a51deccd050`
+`undefined`
