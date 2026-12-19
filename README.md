@@ -1,14 +1,16 @@
 # 黎明旅團 Dawn Guild
 
-## [下載 Windows x64 試玩版 v1.0.6（61.1 MiB）](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/download/v1.0.6/DG-Demo-1.0.6.zip)
+## [下載 Windows x64 試玩版 v1.0.9（61.1 MiB）](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/download/v1.0.9/DG-Demo-1.0.9.zip)
 
-請下載 **DG-Demo-1.0.6.zip**，完整解壓縮後雙擊 **DawnGuild.exe**。請將 DawnGuild.pck 留在同一資料夾。無須安裝 Godot。GitHub 自動產生的 Source code 和 Code → Download ZIP 都不含遊戲。
+請下載 **DG-Demo-1.0.9.zip**，完整解壓縮後雙擊 **DawnGuild.exe**。請將 DawnGuild.pck 留在同一資料夾。無須安裝 Godot。GitHub 自動產生的 Source code 和 Code → Download ZIP 都不含遊戲。
 
-### 從 v1.0.0 接續旅程
+### 從舊版 接續旅程
 
 先關閉遊戲，備份 `%APPDATA%\Godot\app_userdata\DG Dawn Guild`，再將新版解壓到新資料夾。請沿用原本的 Windows 使用者帳號。更新後請勿用舊版開啟新紀錄。存檔保存在本機。
 
 舊旅團沿用簡易進度。通過簡易 48 關即可挑戰普通，普通全通解鎖困難。每輪分開計算星數、首通金幣與未掉裝次數，隊員和裝備共用。
+
+本次更新重繪主城導覽與建築吊牌，加入圖鑑專屬稱號、戰鬥行動者小像及命中火花。簡易全通後，可從簽收簿挑戰常夜、薄霧與長夜，分別保存最佳隊伍及最少行動數。
 
 ### 這次可以試什麼
 
@@ -18,4 +20,4 @@
 
 若遇卡頓，請記下章節、倍速、螢幕解析度和發生時機，例如進場、轉階段或施放大招。回報時請遮住個人資料，無須上傳存檔。
 
-SHA-256 `2A4537B6D30BB04B4F10030EBADB3A288A81D5E29ECB96657B0D13E95BDEC4EC`
+SHA-256 `8800707F34140AA5FAE7043F5A40E868898E2B3DC793195F433494978A135582`
