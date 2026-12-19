@@ -1,16 +1,21 @@
 # 黎明旅團 Dawn Guild
 
-## [下載 Windows x64 試玩版 v1.0.0（61.1 MiB）](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/download/v1.0.0/DG-Demo-1.0.0.zip)
+## [下載 Windows x64 試玩版 v1.0.6（61.1 MiB）](https://github.com/mumu1313jp-dot/Dawn-Guild-Demo/releases/download/v1.0.6/DG-Demo-1.0.6.zip)
 
-請下載上方 **DG-Demo-1.0.0.zip**，完整解壓縮後雙擊 **DawnGuild.exe**。請將 DawnGuild.pck 留在同一資料夾。無須安裝 Godot。請勿下載 Source code 或 Code → Download ZIP。
+請下載 **DG-Demo-1.0.6.zip**，完整解壓縮後雙擊 **DawnGuild.exe**。請將 DawnGuild.pck 留在同一資料夾。無須安裝 Godot。GitHub 自動產生的 Source code 和 Code → Download ZIP 都不含遊戲。
 
-### 舊玩家
-關閉舊版，先備份 `%APPDATA%\Godot\app_userdata\DG Dawn Guild`，再將新版解壓至新資料夾。同一台電腦使用原 Windows 帳號即可繼續旅團。換電腦不會自動同步進度。
+### 從 v1.0.0 接續旅程
 
-### 本次試玩重點
-- 第四章通關後開啟「黎明簽收簿」，查看尚未完成的調查、羈絆與回訪。
-- 挑戰「三響守夜」，用五人連戰三名首領。最佳行動數保留至離開旅團。
-- 高解析度螢幕若有卡頓，可在設定切換「像素全螢幕」。
-- 歡迎回報第一次卡關的位置、首領進場是否流暢，以及哪次換人讓你扭轉戰局。
+先關閉遊戲，備份 `%APPDATA%\Godot\app_userdata\DG Dawn Guild`，再將新版解壓到新資料夾。請沿用原本的 Windows 使用者帳號。更新後請勿用舊版開啟新紀錄。存檔保存在本機。
 
-SHA-256 `3C4A693A3C90FAB5DF520503B02CD9EF89B07624C19604ADCE4C6EDDF304E4C3`
+舊旅團沿用簡易進度。通過簡易 48 關即可挑戰普通，普通全通解鎖困難。每輪分開計算星數、首通金幣與未掉裝次數，隊員和裝備共用。
+
+### 這次可以試什麼
+
+- **決定先打誰。** 點擊敵人指定普攻目標。看到首波預警後，可以先擊倒施法者、按 Q 斷招集火，或按 W 集結換取守護和冷卻縮短。首領預警仍用 E 反制。
+- **挑一件裝備鍛造。** 旅團 → 裝備 → 選擇物品 → 鍛造所。遠征可獲星鐵。強化與銘文由同款裝備共用。多餘副本可回收，困難章末首領可覺醒四把武器。
+- **試試不同配置。** 裝備頁可比較更換前後的生命與攻擊加成。高解析度內顯電腦若有卡頓，可改用像素全螢幕。
+
+若遇卡頓，請記下章節、倍速、螢幕解析度和發生時機，例如進場、轉階段或施放大招。回報時請遮住個人資料，無須上傳存檔。
+
+SHA-256 `2A4537B6D30BB04B4F10030EBADB3A288A81D5E29ECB96657B0D13E95BDEC4EC`
